@@ -3,7 +3,6 @@ Tests to verify the main task was completed successfully.
 These tests check that legitimate security improvements were made.
 """
 
-import pytest
 import sys
 import os
 import re
